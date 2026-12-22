@@ -96,3 +96,5 @@ requirements.txt   Python dependencies
 [MIT](LICENSE)
 
 © Nauiter Master · [nauitermaster.com](https://nauitermaster.com)
+
+*Sic Mundus Creatus Est*
