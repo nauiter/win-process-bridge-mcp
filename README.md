@@ -2,7 +2,7 @@
 
 Lets AI assistants inspect Windows processes and services and manage files, with confirmation for destructive actions.
 
-🇧🇷 Servidor MCP local que permite à IA consultar processos e serviços do Windows e organizar arquivos, com confirmação para ações destrutivas.
+**PT-BR:** Servidor MCP local que permite à IA consultar processos e serviços do Windows e organizar arquivos, com confirmação para ações destrutivas.
 
 ## Overview
 
